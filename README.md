@@ -3,7 +3,6 @@
 # Hey, I'm Yorokobi 👋
 
 [![Status](https://img.shields.io/badge/Status-Building%20Something-7aa2f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yorokobiyt)
-[![Focus](https://img.shields.io/badge/Focus-Development%20%26%20Infrastructure-bb9af7?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/yorokobiyt)
 [![Profile Views](https://komarev.com/ghpvc/?username=yorokobiyt&style=for-the-badge&color=565f89&label=PROFILE+VIEWS)](https://github.com/yorokobiyt)
 
 [Portfolio](https://yorokobiyt.pages.dev)
@@ -38,7 +37,6 @@
 
 **Tools & Infrastructure**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
